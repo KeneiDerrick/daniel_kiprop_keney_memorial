@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A memorial website celebrating the life and memory of Daniel Kiprop Keney." />
+  <title>In Loving Memory | Daniel Kiprop Keney</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Daniel Kiprop Keney memorial home">DKK<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#tribute">Tribute</a>
+      <a href="#memories">Memories</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#condolences">Leave a message</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">FOREVER IN OUR HEARTS</p>
+        <div class="cross" aria-hidden="true">✦</div>
+        <h1>Daniel Kiprop<br><em>Keney</em></h1>
+        <p class="hero-subtitle">A beloved father. A cherished soul. A life remembered with love.</p>
+        <a class="button button-light" href="#tribute">Remembering his life <span>↓</span></a>
+      </div>
+      <p class="hero-note">“Those we love never truly leave us.”</p>
+    </section>
+    <section class="intro section" id="tribute">
+      <div class="section-kicker">A LIFE TO CELEBRATE</div>
+      <h2>His memory lives on<br><em>in the hearts he touched.</em></h2>
+      <div class="intro-rule"></div>
+      <p class="intro-copy">This page is dedicated to the loving memory of <strong>Daniel Kiprop Keney</strong>. Though he is no longer physically with us, the love he gave, the moments we shared, and the memories he created remain part of us every day.</p>
+      <p class="signature">Always loved. Never forgotten.</p>
+    </section>
+
+    <section class="memory-band">
+      <div class="memory-band-inner">
+        <span class="large-quote">“</span>
+        <p>A father’s love leaves a mark that time can never erase.</p>
+        <span class="quote-line"></span>
+      </div>
+    </section>
+
+    <section class="section memories" id="memories">
+      <div class="section-kicker">HIS LEGACY</div>
+      <h2>Remembering <em>Daniel</em></h2>
+      <p class="section-lead">A life is measured not only in years, but in the love shared and the lives made brighter.</p>
+      <div class="memory-cards">
+        <article class="memory-card"><div class="card-icon">♡</div><h3>Love & family</h3><p>The bond of family and the love shared across generations remain a treasured part of his legacy.</p></article>
+        <article class="memory-card"><div class="card-icon">✧</div><h3>Lessons & wisdom</h3><p>The lessons he shared and the values he stood for can continue to guide those who remember him.</p></article>
+        <article class="memory-card"><div class="card-icon">∞</div><h3>A lasting legacy</h3><p>His story continues through the people who carry his memory, kindness, and influence forward.</p></article>
+      </div>
+    </section>
+
+    <section class="gallery-section section" id="gallery">
+      <div class="section-kicker">PRECIOUS MOMENTS</div>
+      <h2>A gallery of <em>memories</em></h2>
+      <p class="section-lead">Add your favourite photographs here to create a personal collection of moments with Dad.</p>
+      <div class="gallery-grid">
+        <div class="photo-placeholder">
+  <img src="images/kenei daddy.jpg" alt="Daniel Kiprop Keney" />
+</div>
+<div class="photo-placeholder">
+  <img src="images/kenei daddy.jpg" alt="Daniel Kiprop Keney" />
+</div>
+        <div class="photo-placeholder">
+  <img src="images/kenei daddy.jpg" alt="Daniel Kiprop Keney" />
+</div>
+<div class="photo-placeholder">
+  <img src="images/kenei daddy.jpg" alt="Daniel Kiprop Keney" />
+</div>
+<div class="photo-placeholder">
+  <img src="images/kenei daddy.jpg" alt="Daniel Kiprop Keney" />
+</div>
+<div class="photo-placeholder">
+  <img src="images/kenei daddy.jpg" alt="Daniel Kiprop Keney" />
+</div>
+      </div>
+    </section>
+
+    <section class="message-section" id="condolences">
+      <div class="message-inner">
+        <div class="section-kicker">SHARE A MEMORY</div>
+        <h2>Leave a <em>tribute</em></h2>
+        <p>If you would like to share a message, a prayer, or a special memory of Daniel, you can write it below. Your message will remain in this browser until you copy or save it.</p>
+        <form id="tributeForm">
+          <label for="visitorName">Your name</label>
+          <input id="visitorName" name="visitorName" placeholder="Your name" required maxlength="60" />
+          <label for="visitorMessage">Your message</label>
+          <textarea id="visitorMessage" name="visitorMessage" rows="4" placeholder="Share a memory or a few words..." required maxlength="700"></textarea>
+          <button class="button button-dark" type="submit">Prepare my tribute <span>→</span></button>
+        </form>
+        <div id="tributeOutput" class="tribute-output" aria-live="polite" hidden></div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-mark">DKK<span>.</span></div>
+    <p>In loving memory of <strong>Daniel Kiprop Keney</strong></p>
+    <p class="footer-small">Forever loved · Forever remembered. made by your son in appreciation for computer science fees and thanks for everything iam today because of you </p>
+    <a href="#home" class="back-top">Back to top ↑</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
